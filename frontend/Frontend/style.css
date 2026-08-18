@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0f1117;
+  color: #e8e8e8;
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+}
+
+.app {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+h1 {
+  font-size: 22px;
+  margin: 0 0 4px;
+  color: #fff;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 13px;
+  color: #a9adba;
+}
+
+input[type="text"] {
+  background: #1a1d27;
+  border: 1px solid #2c2f3b;
+  color: #e8e8e8;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #5b7cff;
+}
+
+input[type="text"]:disabled {
+  opacity: 0.5;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn.start {
+  background: #22c55e;
+  color: #05170c;
+}
+
+.btn.end {
+  background: #ef4444;
+  color: #200404;
+}
+
+.btn.send {
+  background: #5b7cff;
+  color: #0a0e1f;
+  padding: 10px 22px;
+}
+
+.status {
+  margin-left: auto;
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #2c2f3b;
+  color: #a9adba;
+}
+
+.status.active {
+  background: #143d24;
+  color: #4ade80;
+}
+
+.status.busy {
+  background: #3d2f14;
+  color: #facc15;
+}
+
+.result-area {
+  flex: 1;
+  min-height: 320px;
+  max-height: 55vh;
+  overflow-y: auto;
+  background: #12141c;
+  border: 1px solid #2c2f3b;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.placeholder {
+  color: #6b7080;
+  font-size: 14px;
+  margin: auto;
+}
+
+.message {
+  max-width: 90%;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #5b7cff;
+  color: #0a0e1f;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background: #1f2330;
+  color: #e8e8e8;
+  border: 1px solid #2c2f3b;
+}
+
+.message.system {
+  align-self: center;
+  background: transparent;
+  color: #6b7080;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.message.error {
+  align-self: flex-start;
+  background: #3d1414;
+  color: #fca5a5;
+  border: 1px solid #5b1f1f;
+}
+
+.send-row {
+  display: flex;
+  gap: 10px;
+}
+
+.send-row input {
+  flex: 1;
+}

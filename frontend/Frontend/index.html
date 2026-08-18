@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DeepSeek Chat Client</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>DeepSeek Chat</h1>
+
+    <div class="field">
+      <label for="backendUrl">Backend URL</label>
+      <input id="backendUrl" type="text" placeholder="https://your-app.onrender.com" />
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="btn start">Start</button>
+      <button id="endBtn" class="btn end" disabled>End</button>
+      <span id="statusBadge" class="status idle">Idle</span>
+    </div>
+
+    <div id="resultArea" class="result-area">
+      <div class="placeholder">Click Start to begin a new DeepSeek chat.</div>
+    </div>
+
+    <div class="send-row">
+      <input id="messageInput" type="text" placeholder="Type your message..." disabled />
+      <button id="sendBtn" class="btn send" disabled>Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
